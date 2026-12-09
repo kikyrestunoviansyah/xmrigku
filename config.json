@@ -1,0 +1,55 @@
+{
+    "autosave": true,
+    "background": true,
+    "colors": true,
+    "title": "kikyrestu",
+    "randomx": {
+        "init": 1,
+        "1gb-pages": true,
+        "rdmsr": true,
+        "wrmsr": true,
+        "numa": true
+    },
+    "cpu": {
+        "enabled": true,
+        "huge-pages-jit": false,
+        "priority": 1
+    },
+    "donate-level": 1,
+    "donate-over-proxy": 0,
+    "log-file": "gr.log",
+    "pools": [
+        {
+            "url": "rx.unmineable.com:80",
+            "user": "DA1FCycPw2DNoc4ZLyF1Mg2u8eTAqFvju5#8xwz-25mo",
+            "pass": "x",
+            "keepalive": true,
+            "tls": false,
+            "algo": "rx/0"
+        },
+        {
+            "url": "rx.unmineable.com:443",
+            "user": "DA1FCycPw2DNoc4ZLyF1Mg2u8eTAqFvju5#8xwz-25mo",
+            "pass": "x",
+            "keepalive": true,
+            "tls": false,
+            "algo": "rx/0"
+        },
+        {
+            "url": "rx.unmineable.com:3333",
+            "user": "DA1FCycPw2DNoc4ZLyF1Mg2u8eTAqFvju5#8xwz-25mo",
+            "pass": "x",
+            "keepalive": true,
+            "tls": false,
+            "algo": "rx/0"
+        }
+    ],
+    "http": {
+        "enabled": true,
+        "host": "127.0.0.1",
+        "port": 18125,
+        "restricted": true
+    },
+    "syslog": false,
+    "verbose": 0
+}
