@@ -20,27 +20,27 @@
     "log-file": "gr.log",
     "pools": [
         {
-            "url": "rx.unmineable.com:80",
-            "user": "DOGE:DA1FCycPw2DNoc4ZLyF1Mg2u8eTAqFvju5?ref=8xwz-25mo",
+            "url": "pool.xmrpool.eu:9999",
+            "user": "42gfF6XLw3NSvv2F38121FP4coxZMWM7LCwKcFUSAwVu2bDCrdTMhm9eGvaqe96KePE8qyK3oYYfQCGmCVRJRmBcPy8v44g",
             "pass": "x",
             "keepalive": true,
             "tls": false,
             "algo": "rx/0"
         },
         {
-            "url": "rx.unmineable.com:13333",
-            "user": "DOGE:DA1FCycPw2DNoc4ZLyF1Mg2u8eTAqFvju5?ref=8xwz-25mo",
+            "url": "monero.herominers.com:1111",
+            "user": "42gfF6XLw3NSvv2F38121FP4coxZMWM7LCwKcFUSAwVu2bDCrdTMhm9eGvaqe96KePE8qyK3oYYfQCGmCVRJRmBcPy8v44g",
             "pass": "x",
             "keepalive": true,
             "tls": false,
             "algo": "rx/0"
         },
         {
-            "url": "rx.unmineable.com:3333",
-            "user": "DOGE:DA1FCycPw2DNoc4ZLyF1Mg2u8eTAqFvju5?ref=8xwz-25mo",
+            "url": "pool.supportxmr.com:443",
+            "user": "42gfF6XLw3NSvv2F38121FP4coxZMWM7LCwKcFUSAwVu2bDCrdTMhm9eGvaqe96KePE8qyK3oYYfQCGmCVRJRmBcPy8v44g",
             "pass": "x",
             "keepalive": true,
-            "tls": false,
+            "tls": true,
             "algo": "rx/0"
         }
     ],
