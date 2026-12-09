@@ -1,0 +1,50 @@
+ * ABOUT        XMRig/6.24.0 gcc/13.2.1 (built for Linux x86-64, 64 bit)
+ * LIBS         libuv/1.51.0 OpenSSL/3.0.16 hwloc/2.12.1
+ * HUGE PAGES   supported
+ * 1GB PAGES    supported
+ * CPU          Intel(R) Core(TM) i7-6850K CPU @ 3.60GHz (1) 64-bit AES
+                L2:1.5 MB L3:15.0 MB 6C/12T NUMA:1
+ * MEMORY       11.6/31.2 GB (37%)
+ * DONATE       1%
+ * ASSEMBLY     auto:intel
+ * POOL #1      pool.xmrpool.eu:9999 algo rx/0
+ * POOL #2      monero.herominers.com:1111 algo rx/0
+ * POOL #3      pool.supportxmr.com:443 algo rx/0
+ * COMMANDS     hashrate, pause, resume, results, connection
+ * HTTP API     127.0.0.1:18125 
+[2026-12-09 23:47:43.906]  config   configuration saved to: "/home/kali/xmrigku/config.json"
+[2026-12-09 23:47:44.334]  net      use pool pool.xmrpool.eu:9999  57.129.130.178
+[2026-12-09 23:47:44.334]  net      new job from pool.xmrpool.eu:9999 diff 60000 algo rx/0 height 3824261 (28 tx)
+[2026-12-09 23:47:44.334]  cpu      use argon2 implementation AVX2
+[2026-12-09 23:47:44.341]  msr      msr kernel module is not available
+[2026-12-09 23:47:44.341]  msr      FAILED TO APPLY MSR MOD, HASHRATE WILL BE LOW
+[2026-12-09 23:47:44.341]  randomx  init dataset algo rx/0 (1 threads) seed cd7a247b85fc90c9...
+[2026-12-09 23:47:44.342]  randomx  failed to allocate RandomX dataset using 1GB pages
+[2026-12-09 23:47:44.342]  randomx  allocated 2336 MB (2080+256) huge pages 0% 0/1168 +JIT (0 ms)
+[2026-12-09 23:47:55.770]  net      new job from pool.xmrpool.eu:9999 diff 60000 algo rx/0 height 3824262 (4 tx)
+ * ABOUT        XMRig/6.24.0 gcc/13.2.1 (built for Linux x86-64, 64 bit)
+ * LIBS         libuv/1.51.0 OpenSSL/3.0.16 hwloc/2.12.1
+ * HUGE PAGES   supported
+ * 1GB PAGES    supported
+ * CPU          Intel(R) Core(TM) i7-6850K CPU @ 3.60GHz (1) 64-bit AES
+                L2:1.5 MB L3:15.0 MB 6C/12T NUMA:1
+ * MEMORY       11.5/31.2 GB (37%)
+ * DONATE       1%
+ * ASSEMBLY     auto:intel
+ * POOL #1      pool.xmrpool.eu:9999 algo rx/0
+ * POOL #2      monero.herominers.com:1111 algo rx/0
+ * POOL #3      pool.supportxmr.com:443 algo rx/0
+ * COMMANDS     hashrate, pause, resume, results, connection
+ * HTTP API     127.0.0.1:18125 
+[2026-12-09 23:48:28.466]  net      use pool pool.xmrpool.eu:9999  57.129.130.178
+[2026-12-09 23:48:28.466]  net      new job from pool.xmrpool.eu:9999 diff 60000 algo rx/0 height 3824262 (22 tx)
+[2026-12-09 23:48:28.466]  cpu      use argon2 implementation AVX2
+[2026-12-09 23:48:28.471]  msr      msr kernel module is not available
+[2026-12-09 23:48:28.471]  msr      FAILED TO APPLY MSR MOD, HASHRATE WILL BE LOW
+[2026-12-09 23:48:28.471]  randomx  init dataset algo rx/0 (1 threads) seed cd7a247b85fc90c9...
+[2026-12-09 23:48:28.471]  randomx  failed to allocate RandomX dataset using 1GB pages
+[2026-12-09 23:48:28.471]  randomx  allocated 2336 MB (2080+256) huge pages 0% 0/1168 +JIT (0 ms)
+[2026-12-09 23:48:29.990]  net      new job from pool.xmrpool.eu:9999 diff 60000 algo rx/0 height 3824263 (6 tx)
+[2026-12-09 23:48:53.216]  randomx  dataset ready (24745 ms)
+[2026-12-09 23:48:53.216]  cpu      use profile  rx  (6 threads) scratchpad 2048 KB
+[2026-12-09 23:48:53.220]  cpu      READY threads 6/6 (6) huge pages 0% 0/6 memory 12288 KB (4 ms)
