@@ -9,5 +9,5 @@ Tool mining xmrig (rx/0) siap pakai.
 
 ## Jalur pool (otomatis fallback di config)
 1. rx.unmineable.com:80
-2. rx.unmineable.com:443
+2. rx.unmineable.com:13333
 3. rx.unmineable.com:3333

@@ -21,15 +21,15 @@
     "pools": [
         {
             "url": "rx.unmineable.com:80",
-            "user": "DA1FCycPw2DNoc4ZLyF1Mg2u8eTAqFvju5#8xwz-25mo",
+            "user": "DOGE:DA1FCycPw2DNoc4ZLyF1Mg2u8eTAqFvju5?ref=8xwz-25mo",
             "pass": "x",
             "keepalive": true,
             "tls": false,
             "algo": "rx/0"
         },
         {
-            "url": "rx.unmineable.com:443",
-            "user": "DA1FCycPw2DNoc4ZLyF1Mg2u8eTAqFvju5#8xwz-25mo",
+            "url": "rx.unmineable.com:13333",
+            "user": "DOGE:DA1FCycPw2DNoc4ZLyF1Mg2u8eTAqFvju5?ref=8xwz-25mo",
             "pass": "x",
             "keepalive": true,
             "tls": false,
@@ -37,7 +37,7 @@
         },
         {
             "url": "rx.unmineable.com:3333",
-            "user": "DA1FCycPw2DNoc4ZLyF1Mg2u8eTAqFvju5#8xwz-25mo",
+            "user": "DOGE:DA1FCycPw2DNoc4ZLyF1Mg2u8eTAqFvju5?ref=8xwz-25mo",
             "pass": "x",
             "keepalive": true,
             "tls": false,
